@@ -1,10 +1,11 @@
 # Deployment
 ## Continuous Integration
 ### Travis CI
+[travis-ci.org/AndreyStadnyk/finalProject](https://travis-ci.org/AndreyStadnyk/finalProject)
 ### Stylelint
 ### ESLint
 ### Coveralls
-[https://coveralls.io/github/AndreyStadnyk/finalProject](https://coveralls.io/github/AndreyStadnyk/finalProject)
+[coveralls.io/github/AndreyStadnyk/finalProject](https://coveralls.io/github/AndreyStadnyk/finalProject)
 ### SonarQube
 ### Checkstyle
 ### Junit
