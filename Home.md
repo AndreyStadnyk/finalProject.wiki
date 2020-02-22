@@ -9,6 +9,7 @@
 ### SonarQube
 [sonarcloud.io/dashboard?id=AndreyStadnyk_finalProject](https://sonarcloud.io/dashboard?id=AndreyStadnyk_finalProject)
 ### Checkstyle
+mvn validate
 ### Junit
 ### Mockito
 # Development
