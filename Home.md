@@ -4,6 +4,7 @@
 [travis-ci.org/AndreyStadnyk/finalProject](https://travis-ci.org/AndreyStadnyk/finalProject)
 ### Stylelint
 ### ESLint
+Intellij IDEA menu: File / Settings, section: Languages & Frameworks / JavaScript / Code Quality Tools / ESLint
 ### Coveralls
 [coveralls.io/github/AndreyStadnyk/finalProject](https://coveralls.io/github/AndreyStadnyk/finalProject)
 ### SonarQube
