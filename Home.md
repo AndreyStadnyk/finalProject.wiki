@@ -3,6 +3,8 @@
 ### Travis CI
 [travis-ci.org/AndreyStadnyk/finalProject](https://travis-ci.org/AndreyStadnyk/finalProject)
 ### Stylelint
+npm run stylelint-build
+npm run stylelint-dev
 ### ESLint
 Intellij IDEA menu: File / Settings, section: Languages & Frameworks / JavaScript / Code Quality Tools / ESLint
 ### Coveralls
