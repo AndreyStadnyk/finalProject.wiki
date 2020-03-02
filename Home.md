@@ -12,8 +12,10 @@ Intellij IDEA menu: File / Settings, section: Languages & Frameworks / JavaScrip
 [sonarcloud.io/dashboard?id=AndreyStadnyk_finalProject](https://sonarcloud.io/dashboard?id=AndreyStadnyk_finalProject)
 ### Checkstyle
 mvn validate
-### Junit
-### Mockito
 # Development
+## Lombok
+[projectlombok.org/setup/intellij](https://projectlombok.org/setup/intellij)
+## Junit
+## Mockito
 # Documentation
 # User's guide
