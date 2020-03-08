@@ -17,7 +17,13 @@ mvn validate
 [projectlombok.org/setup/intellij](https://projectlombok.org/setup/intellij)
 ## Junit
 ## Mockito
+## React.js
+[ru.reactjs.org/docs](https://ru.reactjs.org/docs/getting-started.html)
+## Material-UI
+[material-ui.com/ru](https://material-ui.com/ru/components/grid/)
+## Redux
+[redux.js.org/introduction](https://redux.js.org/introduction/getting-started/)
 # Documentation
-## Swagger
+## Swagger-UI
 [localhost:8080/swagger-ui](http://localhost:8080/swagger-ui.html#/)
 # User's guide
