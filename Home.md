@@ -18,4 +18,6 @@ mvn validate
 ## Junit
 ## Mockito
 # Documentation
+## Swagger
+[localhost:8080/swagger-ui](http://localhost:8080/swagger-ui.html#/)
 # User's guide
